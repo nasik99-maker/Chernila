@@ -179,4 +179,3 @@ This project is created for demonstration purposes. The design and concept are f
 ---
 
 **Чернила** - Where Art Meets Skin 🎨✨
-check out the site at: https://nasik99-maker.github.io/Chernila/
