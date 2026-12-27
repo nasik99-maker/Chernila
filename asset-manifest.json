@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Chernila/static/css/main.a19864f2.css",
+    "main.js": "/Chernila/static/js/main.b720cb26.js",
+    "index.html": "/Chernila/index.html",
+    "main.a19864f2.css.map": "/Chernila/static/css/main.a19864f2.css.map",
+    "main.b720cb26.js.map": "/Chernila/static/js/main.b720cb26.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a19864f2.css",
+    "static/js/main.b720cb26.js"
+  ]
+}
